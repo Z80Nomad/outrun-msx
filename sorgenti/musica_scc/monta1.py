@@ -36,7 +36,7 @@ def asm(n):
     raise SystemExit('troppi giri')
 b=asm('gioco');assert len(b)==24576,len(b)
 E=dict(re.findall(r'^(\S+)\s+EQU\s+0?([0-9A-F]+)H',open(W+'gioco.sym').read(),re.M))
-open(W+'mus_equ.asm','w').write(''.join('%s equ 0%sh\n'%(n,E[n]) for n in 'MBA MPA MLB MLP MFB MFP MCN MET C50 STP SGO URT B78 LESTO'.split()))
+open(W+'mus_equ.asm','w').write(''.join('%s equ 0%sh\n'%(n,E[n]) for n in 'VEL MBA MPA MLB MLP MFB MFP MCN MET C50 STP SGO URT B78 LESTO'.split()))
 m=asm('mus');assert len(m)<=8192
 r=bytearray(b'\xff'*(256*8192));r[:16384]=b[:16384];n=int(open(G+'bini.txt').read());r[n*8192:n*8192+8192]=b[16384:]
 for k,v in B.items(): assert k not in (0,1,n,253);r[k*8192:k*8192+8192]=v

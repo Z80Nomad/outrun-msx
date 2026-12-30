@@ -8,6 +8,8 @@ Out Run rifatto con grafica nuova, in quattro versioni: una per ogni generazione
 
 > **Qui trovi solo le patch.** La ROM del gioco e i BIOS non sono inclusi: per favore non chiederli e non condividerli qui.
 
+**Novità della v1.2:** su un MSX1 a 50 Hz il gioco non va più lento. Con il tasto **V**, nella scelta della musica, si passa dalla velocità da 60 Hz a quella da 50 Hz. Le altre versioni sono uguali alla v1.1.
+
 **Novità della v1.1:** le canzoni ora sono quelle giuste: Magical Sound Shower, Passing Breeze e Splash Wave. Prima i titoli erano questi, ma due canzoni su tre erano altre.
 
 ## Cosa c'è
@@ -32,13 +34,13 @@ Serve una cartuccia flash da almeno 2 MB, oppure un emulatore. MSX1 e MSX2 hanno
 - **normale**, mapper ASCII8. Usa l'SCC se sta in un'altra cartuccia
 - **SCC cartridge**, mapper Konami SCC. Per chi carica il gioco da una cartuccia che ha l'SCC dentro, come la MegaFlashROM SCC+ SD
 
-Provate su macchine vere: la MSX1 su un Sony HB-501P, la MSX2 su un Sony HB-F700P, la MSX2+ e la turbo R su un Panasonic FS-A1GT. **Su un MSX2+ vero non ancora:** se ne hai uno, scrivi in [Issues](../../issues) com'è andata. Su un MSX1 a 50 Hz il gioco va circa il 17% più lento, la musica no.
+Provate su macchine vere: la MSX1 su un Sony HB-501P, la MSX2 su un Sony HB-F700P, la MSX2+ e la turbo R su un Panasonic FS-A1GT. **Su un MSX2+ vero non ancora:** se ne hai uno, scrivi in [Issues](../../issues) com'è andata.
 
 ## Come si avvia
 
 > **La ROM di partenza è cambiata.** Ora serve quella con le tre canzoni classiche: la versione MSX2 del 1988 con la patch *Enhanced SMS BGM* di ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, usata prima, ha altre canzoni e non va bene.
 
-1. Scarica [OutRun_MSX_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.1_patch.zip)
+1. Scarica [OutRun_MSX_v1.2_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.2_patch.zip)
 2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica il file `.bps` della tua macchina alla tua copia di `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
 3. Con la MegaFlashROM SCC+ SD, usando SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, oppure `SROM /E /D9 /R5 OUTRUN1K.ROM` per le patch SCC cartridge
 
@@ -55,6 +57,8 @@ Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benven
 Out Run remade with new graphics, in four versions: one for each MSX generation. **No V9990 needed.** A free, non-commercial fan project.
 
 > **This page contains the patches only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
+
+**New in v1.2:** on a 50 Hz MSX1 the game no longer runs slower. The **V** key, on the music screen, switches between 60 Hz speed and 50 Hz speed. The other versions are the same as v1.1.
 
 **New in v1.1:** the songs are now the right ones: Magical Sound Shower, Passing Breeze and Splash Wave. The titles were these before, but two songs out of three were different ones.
 
@@ -76,11 +80,11 @@ You need a flash cartridge of 2 MB or more, or an emulator. MSX1 and MSX2 come w
 - **standard**, ASCII8 mapper. Uses an SCC if it is in another cartridge
 - **SCC cartridge**, Konami SCC mapper. If you load the game from a cartridge with its own SCC, such as the MegaFlashROM SCC+ SD
 
-Tested on real machines: the MSX1 version on a Sony HB-501P, the MSX2 version on a Sony HB-F700P, the MSX2+ and turbo R versions on a Panasonic FS-A1GT. **Not yet on a real MSX2+:** if you have one, tell me how it went in [Issues](../../issues). On a 50 Hz MSX1 the game runs about 17% slower, the music does not.
+Tested on real machines: the MSX1 version on a Sony HB-501P, the MSX2 version on a Sony HB-F700P, the MSX2+ and turbo R versions on a Panasonic FS-A1GT. **Not yet on a real MSX2+:** if you have one, tell me how it went in [Issues](../../issues).
 
 > **The base ROM has changed.** You now need the one with the three classic songs: the 1988 MSX2 version with the *Enhanced SMS BGM* patch by ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, used before, has other songs and will not work.
 
-1. Download [OutRun_MSX_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.1_patch.zip)
+1. Download [OutRun_MSX_v1.2_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.2_patch.zip)
 2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply the `.bps` file for your machine to your own copy of `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
 3. With the MegaFlashROM SCC+ SD, using SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, or `SROM /E /D9 /R5 OUTRUN1K.ROM` for the SCC cartridge patches
 

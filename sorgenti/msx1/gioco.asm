@@ -350,7 +350,7 @@ gi4:    push af               ; intanto si prepara il prossimo
 gi4a:
         call avanza
         call avanza
-        call corsa
+gi4c:   call corsa
         call fisica
         call ostacoli
         call traffico
@@ -359,6 +359,9 @@ gi4a:
         call z,tempo
         call punti
         call fincor
+        ld b,1                ; a 50 Hz: ogni 5 passi se ne fa uno in piu' (sterzo, traffico, tempo), senza avanzare
+        call vb
+        jr z,gi4c
 gi4b:   pop af
         dec a
         jr nz,gi4
@@ -487,6 +490,8 @@ sprv:   push af
 avanza: ld hl,(PRO)
         ld de,(VEL)
         add hl,de
+        ld de,(VX)            ; a 50 Hz: un quinto in piu', cosi' si va forte come a 60
+        add hl,de
         ld a,h
         ld h,0
         ld (PRO),hl
@@ -601,7 +606,9 @@ mu1c:   ld b,a
         cp b
         ld a,b
         jr nz,mu3
-mu1b:   call leggi
+mu1b:   ld b,0
+        call vb
+        call leggi
         bit 0,c
         jr nz,mu4
         ld a,(SCEL)
@@ -633,7 +640,18 @@ mu4:    ld a,(SCEL)           ; si parte dall'inizio della canzone
         call cinema
         jp gioco
 ; nome della canzone e tasto acceso
-mostrac: ld a,BSCH+2
+VX      equ 0EC76h
+; velocita' a 50 Hz (velo_ in mus.asm). B = 0 tasto V, 1 un passo di gioco (Z = fanne un altro), 2 scritta
+vb:     di
+        ld a,BMUS
+        ld (6800h),a
+        call 600Ch
+        call su_fin
+        ei
+        ret
+mostrac: ld b,2
+        call vb
+        ld a,BSCH+2
         ld (7000h),a
         ld de,9*256+56        ; riga 9, punto 56
         call msc

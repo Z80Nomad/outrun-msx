@@ -5,6 +5,7 @@
         jp brano_
         jp cersc_
         jp zitto_
+        jp velo_
 SV      equ 0EC00h
 BKS     equ SV+14
 SBU     equ SV+15
@@ -256,6 +257,11 @@ zi1:    ld a,(hl)
 ZI_:    db 8,9,10
 cersc_: call cercas
         xor a
+        ld (VPN),a
+        ld (VPC),a
+        ld (VPK),a
+        ld (VX),a
+        ld (VX+1),a
         ld (TPK),a
         ld (SMU),a
         ld a,(SCT)
@@ -272,6 +278,96 @@ cs2:    ld a,(hl)
         inc hl
         djnz cs2
         ret
+; ---- MSX1 a 50 Hz: il gioco puo' andare forte come a 60 (di partenza) o restare piu' lento. Tasto V nella scelta della musica
+VPN     equ SV+115            ; 0 = piena, 1 = normale
+VPC     equ SV+116            ; conta i passi
+VPK     equ SV+117            ; tasto V al giro prima
+VX      equ SV+118            ; velocita' in piu' (2)
+velo_:  ld a,(2Dh)            ; solo MSX1...
+        or a
+        ret nz
+        ld a,(2Bh)            ; ...a 50 Hz
+        cpl
+        and 80h
+        ret nz
+        dec b
+        jr z,vepas
+        dec b
+        jr z,vescr
+        in a,(0AAh)           ; riga 5, bit 3 = V
+        and 0F0h
+        or 5
+        out (0AAh),a
+        nop
+        in a,(0A9h)
+        cpl
+        and 8
+        ld hl,VPK
+        cp (hl)
+        ld (hl),a
+        ret z
+        or a
+        ret z
+        ld a,(VPN)
+        xor 1
+        ld (VPN),a
+vescr:  ld a,(VPN)            ; riga 23 dello schermo: disegno e colori
+        or a
+        ld hl,VETX
+        jr z,vs1
+        ld hl,VETX+256
+vs1:    ld de,17h*256+4000h
+        call vdov
+        ld b,0
+vs2:    ld a,(hl)
+        out (98h),a
+        inc hl
+        djnz vs2
+        ld de,37h*256+4000h
+        call vdov
+vs3:    ld a,0B1h
+        out (98h),a
+        djnz vs3
+        ret
+vdov:   ld a,e
+        out (99h),a
+        ld a,d
+        out (99h),a
+        ret
+vepas:  ld hl,0
+        ld a,(VPN)
+        or a
+        jr nz,vp9
+        ld hl,(VEL)           ; un quinto: 1/8 + 1/16 + 1/64
+        ld b,3
+vp1:    srl h
+        rr l
+        djnz vp1
+        ld d,h
+        ld e,l
+        srl d
+        rr e
+        add hl,de
+        srl d
+        rr e
+        srl d
+        rr e
+        add hl,de
+        ld (VX),hl
+        ld hl,VPC
+        inc (hl)
+        ld a,(hl)
+        cp 6                  ; 5 passi normali e uno in piu'
+        jr z,vp3
+        cp 5
+        ret                   ; Z al quinto
+vp3:    ld (hl),0
+        or a                  ; mai zero qui
+        ret
+vp9:    ld (VX),hl
+        or a
+        ret
+VETX:   incbin "./msx1/g15/velo.bin"
         include "scc_tab.asm"
         include "../../scc/suonascc.asm"
 FINM:
