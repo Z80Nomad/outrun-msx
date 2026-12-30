@@ -1,2 +1,86 @@
-# outrun-msx
-Out Run remade with new graphics for MSX1, MSX2, MSX2+ and turbo R. No V9990 needed. Patches only.
+# Out Run per MSX1, MSX2, MSX2+ e turbo R
+
+*(English below)*
+
+Out Run rifatto con grafica nuova, in quattro versioni: una per ogni generazione di MSX. **Non serve la V9990.** Progetto amatoriale e gratuito.
+
+![Le quattro versioni](schermata.png)
+
+> **Qui trovi solo le patch.** La ROM del gioco e i BIOS non sono inclusi: per favore non chiederli e non condividerli qui.
+
+## Cosa c'è
+
+- Le 15 tappe con i bivi, i 5 arrivi e la mappa del percorso
+- Circa 30 fotogrammi al secondo
+- Tre musiche a scelta e la classifica con il nome
+
+## Quale versione
+
+| Versione | Per chi | Musica |
+|---|---|---|
+| **MSX1** | qualsiasi MSX | SCC o PSG |
+| **MSX2** | MSX2 con 128 KB di memoria video | FM, SCC o PSG |
+| **MSX2+** | MSX2+ o turbo R: più colori | FM |
+| **turbo R** | FS-A1ST o FS-A1GT: oggetti più grandi e dettagliati | FM |
+
+La musica si sceglie da sola: prima l'FM, poi l'SCC, poi il PSG. Il tasto **P** la cambia: nella MSX2 dalla schermata del titolo, nella MSX1 in qualsiasi momento.
+
+Serve una cartuccia flash da almeno 2 MB, oppure un emulatore. MSX1 e MSX2 hanno due patch, il gioco è identico:
+
+- **normale**, mapper ASCII8. Usa l'SCC se sta in un'altra cartuccia
+- **SCC cartridge**, mapper Konami SCC. Per chi carica il gioco da una cartuccia che ha l'SCC dentro, come la MegaFlashROM SCC+ SD
+
+Provate su macchine vere: la MSX1 su un Sony HB-501P, la MSX2 su un Sony HB-F700P, la MSX2+ e la turbo R su un Panasonic FS-A1GT. **Su un MSX2+ vero non ancora:** se ne hai uno, scrivi in [Issues](../../issues) com'è andata. Su un MSX1 a 50 Hz il gioco va circa il 17% più lento, la musica no.
+
+## Come si avvia
+
+1. Vai in [Releases](../../releases) e scarica `OutRun_MSX_v1.0_patch.zip`
+2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica il file `.bps` della tua macchina alla tua copia di `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 byte, CRC32 `69CF61FB`)
+3. Con la MegaFlashROM SCC+ SD, usando SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, oppure `SROM /E /D9 /R5 OUTRUN1K.ROM` per le patch SCC cartridge
+
+I comandi e i codici di controllo sono nel file `LEGGIMI.txt`.
+
+---
+
+## English
+
+Out Run remade with new graphics, in four versions: one for each MSX generation. **No V9990 needed.** A free, non-commercial fan project.
+
+> **This page contains the patches only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
+
+- All 15 stages with the forks, the 5 endings and the route map
+- About 30 frames per second
+- Three songs to choose from and a high score table with names
+
+| Version | For | Music |
+|---|---|---|
+| **MSX1** | any MSX | SCC or PSG |
+| **MSX2** | MSX2 with 128 KB of video memory | FM, SCC or PSG |
+| **MSX2+** | MSX2+ or turbo R: more colours | FM |
+| **turbo R** | FS-A1ST or FS-A1GT: larger, more detailed objects | FM |
+
+The music is chosen automatically: first FM, then SCC, then PSG. The **P** key changes it: on the title screen in the MSX2 version, at any time in the MSX1 version.
+
+You need a flash cartridge of 2 MB or more, or an emulator. MSX1 and MSX2 come with two patches, the game is the same:
+
+- **standard**, ASCII8 mapper. Uses an SCC if it is in another cartridge
+- **SCC cartridge**, Konami SCC mapper. If you load the game from a cartridge with its own SCC, such as the MegaFlashROM SCC+ SD
+
+Tested on real machines: the MSX1 version on a Sony HB-501P, the MSX2 version on a Sony HB-F700P, the MSX2+ and turbo R versions on a Panasonic FS-A1GT. **Not yet on a real MSX2+:** if you have one, tell me how it went in [Issues](../../issues). On a 50 Hz MSX1 the game runs about 17% slower, the music does not.
+
+1. Go to [Releases](../../releases) and get `OutRun_MSX_v1.0_patch.zip`
+2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply the `.bps` file for your machine to your own copy of `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 bytes, CRC32 `69CF61FB`)
+3. With the MegaFlashROM SCC+ SD, using SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, or `SROM /E /D9 /R5 OUTRUN1K.ROM` for the SCC cartridge patches
+
+Controls and checksums are in `README.txt`. The text in the game is in Italian.
+
+---
+
+## Crediti / Credits
+
+- Gioco originale / original game: Out Run, Sega / Pony Canyon (1988)
+- Queste versioni / these versions: Livio, con l'aiuto di Claude (AI) / with the help of Claude (AI)
+- Musica FM / FM music: "Enhanced SMS 3D BGM", ToughkidCST (2024)
+
+Out Run è un marchio di Sega. Progetto amatoriale, non affiliato a Sega.
+Out Run is a trademark of Sega. Fan project, not affiliated with Sega.
