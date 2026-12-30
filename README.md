@@ -8,6 +8,8 @@ Out Run rifatto con grafica nuova, in quattro versioni: una per ogni generazione
 
 > **Qui trovi solo le patch.** La ROM del gioco e i BIOS non sono inclusi: per favore non chiederli e non condividerli qui.
 
+**Novità della v1.1:** le canzoni ora sono quelle giuste: Magical Sound Shower, Passing Breeze e Splash Wave. Prima i titoli erano questi, ma due canzoni su tre erano altre.
+
 ## Cosa c'è
 
 - Le 15 tappe con i bivi, i 5 arrivi e la mappa del percorso
@@ -34,8 +36,10 @@ Provate su macchine vere: la MSX1 su un Sony HB-501P, la MSX2 su un Sony HB-F700
 
 ## Come si avvia
 
-1. Vai in [Releases](../../releases) e scarica `OutRun_MSX_v1.0_patch.zip`
-2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica il file `.bps` della tua macchina alla tua copia di `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 byte, CRC32 `69CF61FB`)
+> **La ROM di partenza è cambiata.** Ora serve quella con le tre canzoni classiche: la versione MSX2 del 1988 con la patch *Enhanced SMS BGM* di ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, usata prima, ha altre canzoni e non va bene.
+
+1. Vai in [Releases](../../releases) e scarica `OutRun_MSX_v1.1_patch.zip`
+2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica il file `.bps` della tua macchina alla tua copia di `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
 3. Con la MegaFlashROM SCC+ SD, usando SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, oppure `SROM /E /D9 /R5 OUTRUN1K.ROM` per le patch SCC cartridge
 
 I comandi e i codici di controllo sono nel file `LEGGIMI.txt`.
@@ -51,6 +55,8 @@ Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benven
 Out Run remade with new graphics, in four versions: one for each MSX generation. **No V9990 needed.** A free, non-commercial fan project.
 
 > **This page contains the patches only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
+
+**New in v1.1:** the songs are now the right ones: Magical Sound Shower, Passing Breeze and Splash Wave. The titles were these before, but two songs out of three were different ones.
 
 - All 15 stages with the forks, the 5 endings and the route map
 - About 30 frames per second
@@ -72,8 +78,10 @@ You need a flash cartridge of 2 MB or more, or an emulator. MSX1 and MSX2 come w
 
 Tested on real machines: the MSX1 version on a Sony HB-501P, the MSX2 version on a Sony HB-F700P, the MSX2+ and turbo R versions on a Panasonic FS-A1GT. **Not yet on a real MSX2+:** if you have one, tell me how it went in [Issues](../../issues). On a 50 Hz MSX1 the game runs about 17% slower, the music does not.
 
-1. Go to [Releases](../../releases) and get `OutRun_MSX_v1.0_patch.zip`
-2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply the `.bps` file for your machine to your own copy of `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 bytes, CRC32 `69CF61FB`)
+> **The base ROM has changed.** You now need the one with the three classic songs: the 1988 MSX2 version with the *Enhanced SMS BGM* patch by ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, used before, has other songs and will not work.
+
+1. Go to [Releases](../../releases) and get `OutRun_MSX_v1.1_patch.zip`
+2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply the `.bps` file for your machine to your own copy of `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
 3. With the MegaFlashROM SCC+ SD, using SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, or `SROM /E /D9 /R5 OUTRUN1K.ROM` for the SCC cartridge patches
 
 Controls and checksums are in `README.txt`. The text in the game is in Italian.
@@ -88,7 +96,7 @@ If you want to build on this, improve it or make something similar, you're welco
 
 - Gioco originale / original game: Out Run, Sega / Pony Canyon (1988)
 - Queste versioni / these versions: Livio, con l'aiuto di Claude (AI) / with the help of Claude (AI)
-- Musica FM / FM music: "Enhanced SMS 3D BGM", ToughkidCST (2024)
+- Musica FM / FM music: "Enhanced SMS BGM", ToughkidCST (2024)
 
 Out Run è un marchio di Sega. Progetto amatoriale, non affiliato a Sega.
 Out Run is a trademark of Sega. Fan project, not affiliated with Sega.
