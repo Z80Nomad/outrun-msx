@@ -62,7 +62,7 @@ if __name__=='__main__':
     RADP=len(tab);n=len(out)
     for k in range(3): agg(lz(R_[k][100:].tobytes(),len(out)))
     print('autoradio',len(out)-n)
-    import pickle;TZ=spezza(lz(cod(Q.titolo(),.12).tobytes()),((255,0,8192),(45,92,8100),(77,2192,6000),(94,4192,4000)));TITP=len(tab);tab.append((TZ[0][0],0x8000+TZ[0][1]));MAPP=len(tab);_ps=(((246,3200,4980),(254,4096,4090)),((25,4210,3970),));M1=spezza(lz(cod(Q.mappa(1),.12).tobytes()),_ps[0]);M0=spezza(lz(cod(Q.mappa(0),.12).tobytes()),_ps[1]);assert len(M0)==1;tab+=[(M1[0][0],0x8000+M1[0][1]),(M0[0][0],0x8000+M0[0][1])];print('percorso',[len(q) for _,_,q in M1+M0]);pickle.dump(TZ+M1+M0,open(G+'inizio.pkl','wb'));print('schermata d inizio',[len(q) for _,_,q in TZ])
+    import pickle;TZ=spezza(lz(cod(Q.titolo(),.12).tobytes()),((255,0,8192),(91,0,8192),(92,0,8192),(93,0,8192)));TITP=len(tab);tab.append((TZ[0][0],0x8000+TZ[0][1]));MAPP=len(tab);_ps=(((246,3200,4980),(254,4096,4090)),((25,4210,3970),));M1=spezza(lz(cod(Q.mappa(1),.12).tobytes()),_ps[0]);M0=spezza(lz(cod(Q.mappa(0),.12).tobytes()),_ps[1]);assert len(M0)==1;tab+=[(M1[0][0],0x8000+M1[0][1]),(M0[0][0],0x8000+M0[0][1])];print('percorso',[len(q) for _,_,q in M1+M0]);pickle.dump(TZ+M1+M0,open(G+'inizio.pkl','wb'));print('schermata d inizio',[len(q) for _,_,q in TZ])
     sys.path.insert(0,'./msx1/g15');import finali;fo=Q.segni()
     cl=open('./msx2p/classifica.bin','rb').read();assert len(cl)==112 and max(cl)<40;S=' 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ.-';riga=bytes(S.index(c) for c in 'I TUOI PT:'.replace(':','.'))
     open(G+'schermi.bin','wb').write(out);print('totale',len(out),'banchi',len(out)/8192)

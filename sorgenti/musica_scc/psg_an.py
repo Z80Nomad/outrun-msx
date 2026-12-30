@@ -1,7 +1,7 @@
 import sys;sys.path.insert(0,'./tmp/mus');sys.path.insert(0,'./msx2p')
 import numpy as np,collections,math
 from fai import serie
-S=[(2,2739,2769,7560),(0,2737,4860,16128),(1,2738,2768,9600)]
+S=[(2,1752,3876,16128),(0,1752,3300,5990),(1,1752,3500,5946)]
 def note(n,k0,fine):
     """stato per quadro: 9 voci (midi float o None, strumento, volume, nuova) e batteria"""
     ev=serie(n);r=np.zeros(64,int);out=[]

@@ -1,8 +1,9 @@
 # le tre canzoni per il PSG: melodia, basso, terza voce ad arpeggio con la batteria. 7 byte a quadro
 from psg_an import *
 Q='./msx2/'
-SOST={1,4,5,7,8,9,10,11,13}
-PRIO={2:(0,2),0:(0,4,2),1:(0,3)}
+SOST={0,1,4,5,7,8,9,10,11,12,13}
+PRIO={2:(0,4,2),0:(4,5),1:(5,4)}
+BASSO={2:1,0:0,1:0}
 def per(m): 
     while m>95: m-=12
     return min(4095,max(1,int(round(111861/(440*2**((m-69)/12))))))
@@ -21,8 +22,9 @@ def psg(n,k0,fine):
             m,i,v,_=vo[le];t=eta[le];p=per(m)
             if t>16 and i in SOST: p+=(0,1,1,0,0,-1,-1,0)[(t//2)&7]*max(1,p//220)   # vibrato leggero
             A=(p,vol(i,t,13))
-        if vo[1][0] is not None: m,i,v,_=vo[1];B=(per(m),vol(14,eta[1],13))
-        al=[c for c in range(2,6) if c!=le and vo[c][0] is not None]+([0] if le not in (None,0) and vo[0][0] is not None else [])
+        b_=BASSO[n]
+        if vo[b_][0] is not None: m,i,v,_=vo[b_];B=(per(m),vol(14,eta[b_],13))
+        al=[c for c in range(6) if c not in (le,b_) and vo[c][0] is not None]
         # note diverse, senza ripetere la melodia
         u={}
         for c in al:

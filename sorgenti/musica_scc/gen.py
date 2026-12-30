@@ -3,7 +3,7 @@ import sys,subprocess,pickle,shutil,os
 sys.path.insert(0,'./tmp/mus');sys.path.insert(0,'./msx2p')
 import z80
 from fai import serie
-S=[(2,2739,2769,7560),(0,2737,4860,16128),(1,2738,2768,9600)]
+S=[(2,1752,3876,16128),(0,1752,3300,5990),(1,1752,3500,5946)]
 D='./scc/'
 M='./orig3/mus88/'
 os.makedirs(D+'w',exist_ok=True)

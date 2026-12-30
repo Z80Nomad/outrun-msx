@@ -2796,10 +2796,10 @@ fq3_:   pop af
 BRANIS:
         db 22
         dw 40960
-        db 26
-        dw 48421
-        db 129
-        dw 48659
+        db 126
+        dw 48726
+        db 130
+        dw 43434
 SV equ 0EC00h
 BKS equ SV+14
 SBU equ SV+15

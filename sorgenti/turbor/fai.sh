@@ -44,3 +44,4 @@ for b_,o_,q in pickle.load(open('inizio.pkl','rb')):
     z=b_*8192+o_;assert set(r[z:z+len(q)])=={255},(b_,o_);r[z:z+len(q)]=q
 open('OUTRUNTR.ROM','wb').write(r);print('ok')
 P
+python3 ./msxtr/ferrom.py $PWD/OUTRUNTR.ROM && mv $PWD/OUTRUNTR.ROM.nuova $PWD/OUTRUNTR.ROM
