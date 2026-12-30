@@ -587,10 +587,9 @@ mscher: ld l,a
         ld a,h
         ld (SMO),a
         push hl
-        outr 2,1
-        outr 0,7              ; bordo nero: qui il colore e' a 8 bit
-        outr 0,15
-        outr 0,23
+        ld hl,MSR             ; schermo spento, bordo nero, e disegni degli sprite a E000h: la gara ne usa due copie
+        ld bc,0A99h           ; e puo' finire sull'altra (dalla seconda partita: macchia nell'autoradio e livelli spenti)
+        otir
         ld hl,PSGZ
         ld b,4
 ms1:    ld a,(hl)
@@ -603,6 +602,7 @@ ms1:    ld a,(hl)
         outr 0Eh,0
         xor a
         ld (SCA),a
+        ld (DLR),a            ; prima copia dei disegni: regalto rimette il registro 6 da qui
         call regalto
         ld a,(SMO)
         out (99h),a
@@ -746,6 +746,7 @@ avan1:  ld hl,8000h
         ret
 accendi: outr 42h,1
         ret
+MSR:    db 2,81h, 1Ch,86h, 0,87h, 0,8Fh, 0,97h
 PSGZ:   db 7,0BFh, 8,0, 9,0, 10,0
 ; colori delle schermate: 8 rosso 10 azzurro 11 giallo 12 grigio 14 blu notte 15 bianco
 PALM:   dw 0,0,0,0,0,0,0,0, 0171h,0,0637h,0672h,0444h,0,0112h,0777h
