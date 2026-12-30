@@ -38,7 +38,7 @@ Provate su macchine vere: la MSX1 su un Sony HB-501P, la MSX2 su un Sony HB-F700
 
 > **La ROM di partenza è cambiata.** Ora serve quella con le tre canzoni classiche: la versione MSX2 del 1988 con la patch *Enhanced SMS BGM* di ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, usata prima, ha altre canzoni e non va bene.
 
-1. Vai in [Releases](../../releases) e scarica `OutRun_MSX_v1.1_patch.zip`
+1. Scarica [OutRun_MSX_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.1_patch.zip)
 2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica il file `.bps` della tua macchina alla tua copia di `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
 3. Con la MegaFlashROM SCC+ SD, usando SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, oppure `SROM /E /D9 /R5 OUTRUN1K.ROM` per le patch SCC cartridge
 
@@ -80,7 +80,7 @@ Tested on real machines: the MSX1 version on a Sony HB-501P, the MSX2 version on
 
 > **The base ROM has changed.** You now need the one with the three classic songs: the 1988 MSX2 version with the *Enhanced SMS BGM* patch by ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, used before, has other songs and will not work.
 
-1. Go to [Releases](../../releases) and get `OutRun_MSX_v1.1_patch.zip`
+1. Download [OutRun_MSX_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.1_patch.zip)
 2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply the `.bps` file for your machine to your own copy of `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
 3. With the MegaFlashROM SCC+ SD, using SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, or `SROM /E /D9 /R5 OUTRUN1K.ROM` for the SCC cartridge patches
 
