@@ -40,6 +40,10 @@ Provate su macchine vere: la MSX1 su un Sony HB-501P, la MSX2 su un Sony HB-F700
 
 I comandi e i codici di controllo sono nel file `LEGGIMI.txt`.
 
+## Riuso
+
+Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benvenuto: basta citare il progetto e, se ti va, farcelo sapere in [Issues](../../issues). Questo vale solo per le nostre modifiche: il gioco originale resta di Sega e la musica FM è di ToughkidCST.
+
 ---
 
 ## English
@@ -73,6 +77,10 @@ Tested on real machines: the MSX1 version on a Sony HB-501P, the MSX2 version on
 3. With the MegaFlashROM SCC+ SD, using SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, or `SROM /E /D9 /R5 OUTRUN1K.ROM` for the SCC cartridge patches
 
 Controls and checksums are in `README.txt`. The text in the game is in Italian.
+
+## Reuse
+
+If you want to build on this, improve it or make something similar, you're welcome to: just credit the project and, if you like, let us know in [Issues](../../issues). This covers our changes only: the original game belongs to Sega and the FM music is by ToughkidCST.
 
 ---
 
