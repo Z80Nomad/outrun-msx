@@ -1,0 +1,5 @@
+import sys
+d=bytearray(open(sys.argv[1],'rb').read())
+assert d[0x1e:0x21]==b'\x2a\xc1\xfc' and d[0x2d:0x2f]==b'\xe6\xc0',(d[0x1e:0x21].hex(),d[0x2d:0x2f].hex())
+d[0x1e]=0x21;d[0x2e]=0x0c
+open(sys.argv[2],'wb').write(d)

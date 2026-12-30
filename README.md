@@ -42,7 +42,7 @@ I comandi e i codici di controllo sono nel file `LEGGIMI.txt`.
 
 ## Riuso
 
-Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benvenuto: basta citare il progetto e, se ti va, farcelo sapere in [Issues](../../issues). Questo vale solo per le nostre modifiche: il gioco originale resta di Sega e la musica FM è di ToughkidCST.
+Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benvenuto: basta citare il progetto e, se ti va, farcelo sapere in [Issues](../../issues). Il codice è nella cartella [`sorgenti`](sorgenti). Questo vale solo per le nostre modifiche: il gioco originale resta di Sega e la musica FM è di ToughkidCST.
 
 ---
 
@@ -80,7 +80,7 @@ Controls and checksums are in `README.txt`. The text in the game is in Italian.
 
 ## Reuse
 
-If you want to build on this, improve it or make something similar, you're welcome to: just credit the project and, if you like, let us know in [Issues](../../issues). This covers our changes only: the original game belongs to Sega and the FM music is by ToughkidCST.
+If you want to build on this, improve it or make something similar, you're welcome to: just credit the project and, if you like, let us know in [Issues](../../issues). The source code is in the [`sorgenti`](sorgenti) folder. This covers our changes only: the original game belongs to Sega and the FM music is by ToughkidCST.
 
 ---
 

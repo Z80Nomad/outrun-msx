@@ -1,0 +1,16 @@
+        include "tr.inc"
+        org 9FEAh
+        push hl
+        push bc
+        ex de,hl
+        ld a,0F0h
+        sub b
+        ld d,a
+        ld e,80h
+        call 97C9h
+        pop bc
+        pop de
+        pop af
+        ld e,a
+        ld hl,0B626h
+        jp TRA
