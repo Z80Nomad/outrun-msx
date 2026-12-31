@@ -6,7 +6,7 @@ Out Run rifatto con grafica nuova, in quattro versioni: una per ogni generazione
 
 ![Le quattro versioni](schermata.png)
 
-> **Qui trovi solo le patch.** La ROM del gioco e i BIOS non sono inclusi: per favore non chiederli e non condividerli qui.
+> **Qui trovi solo le patch.** La ROM del gioco e i BIOS non li posso includere, quindi serve la tua copia. Grazie per la comprensione!
 
 **Novità della v1.3:** nella versione turbo R, dalla seconda partita l'autoradio aveva una macchia e le barrette ferme: corretto. Le altre versioni sono uguali alla v1.2.
 
@@ -58,7 +58,7 @@ Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benven
 
 Out Run remade with new graphics, in four versions: one for each MSX generation. **No V9990 needed.** A free, non-commercial fan project.
 
-> **This page contains the patches only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
+> **This page contains the patches only.** I can't include the game ROM or the BIOS files, so you will need your own copy. Thanks for understanding!
 
 **New in v1.3:** in the turbo R version, from the second game on the car radio had a spot and its level bars did not move: fixed. The other versions are the same as v1.2.
 
