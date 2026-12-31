@@ -12,8 +12,9 @@ Il codice con cui sono fatte le versioni di Out Run per MSX. È pubblicato perch
 | `msx2` | gioco per MSX2 (V9938). `fai15.py` parte dal codice MSX2+ e lo adatta |
 | `msx2plus` | gioco per MSX2+ (V9958) |
 | `turbor` | gioco per turbo R: oggetti grandi e codice R800 |
-| `msx2plus_low_camera`, `turbor_low_camera` | le versioni con l'inquadratura più bassa. `b2_fai.py` e `prova_fai.py` partono dal codice delle altre due e lo adattano |
+| `msx2_low_camera`, `msx2plus_low_camera`, `turbor_low_camera` | le versioni con l'inquadratura più bassa. `bassa_dati.py` e `bassa_asm.py` adattano il codice MSX2; `b2_fai.py` e `prova_fai.py` partono dal codice delle altre due e lo adattano |
 | `musica_scc` | da FM a SCC e PSG: traduttore dal vivo (`fms.asm`), compressore (`enc.py`) e lettore (`suonascc.asm`) |
+| `musica_psg` | arrangiamento per il PSG: `arr.py` lo crea, `suona.py` lo fa ascoltare sul PC, `dati.py` lo mette nel gioco. Usa `psg_an.py` di `musica_scc` |
 | `outrun_1988` | modifiche alla versione MSX2 del 1988 |
 | `schermate` | generatori di titolo, cartelloni e autoradio |
 
@@ -35,8 +36,9 @@ The code behind the Out Run versions for MSX, published so that anyone can read 
 | `msx2` | MSX2 (V9938) game. `fai15.py` starts from the MSX2+ code and adapts it |
 | `msx2plus` | MSX2+ (V9958) game |
 | `turbor` | turbo R game: large objects and R800 code |
-| `msx2plus_low_camera`, `turbor_low_camera` | the versions with the lower camera. `b2_fai.py` and `prova_fai.py` start from the code of the other two and adapt it |
+| `msx2_low_camera`, `msx2plus_low_camera`, `turbor_low_camera` | the versions with the lower camera. `bassa_dati.py` and `bassa_asm.py` adapt the MSX2 code; `b2_fai.py` and `prova_fai.py` start from the code of the other two and adapt it |
 | `musica_scc` | from FM to SCC and PSG: live translator (`fms.asm`), packer (`enc.py`) and player (`suonascc.asm`) |
+| `musica_psg` | PSG arrangement: `arr.py` creates it, `suona.py` plays it on a PC, `dati.py` puts it in the game. Uses `psg_an.py` from `musica_scc` |
 | `outrun_1988` | changes to the 1988 MSX2 version |
 | `schermate` | generators for the title, billboards and car radio |
 

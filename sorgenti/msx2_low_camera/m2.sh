@@ -1,0 +1,1 @@
+cd ./m2b; rm -rf b2; cp -r g15 b2; python3 bassa_dati.py || exit 1; cd b2; rm -f *.ROM gz*; DATI=1 K5=${K5:-0} bash fai.sh > fai.log 2>&1; grep -v "vicini\|lontani" fai.log | tail -${1:-12}; md5sum *.ROM
