@@ -8,6 +8,8 @@ Out Run rifatto con grafica nuova, in quattro versioni: una per ogni generazione
 
 > **Qui trovi solo le patch.** La ROM del gioco e i BIOS non li posso includere, quindi serve la tua copia. Grazie per la comprensione!
 
+**Novità della v1.4:** due versioni in più, per **MSX2+** e **turbo R**, con l'inquadratura più bassa. La strada si vede più da dietro, la prospettiva è migliore e le auto da raggiungere si vedono prima. Ho corretto anche il fumo, che ora esce da dietro le ruote, e la Ferrari, che all'inizio del testacoda si rompeva in pezzi per un attimo. **Le versioni di prima restano uguali:** scegli quella che ti piace di più. La MSX2 con l'inquadratura bassa è in lavorazione.
+
 **Novità della v1.3:** nella versione turbo R, dalla seconda partita l'autoradio aveva una macchia e le barrette ferme: corretto. Le altre versioni sono uguali alla v1.2.
 
 **Novità della v1.2:** su un MSX1 a 50 Hz il gioco non va più lento. Con il tasto **V**, nella scelta della musica, si passa dalla velocità da 60 Hz a quella da 50 Hz. Le altre versioni sono uguali alla v1.1.
@@ -28,6 +30,8 @@ Out Run rifatto con grafica nuova, in quattro versioni: una per ogni generazione
 | **MSX2** | MSX2 con 128 KB di memoria video | FM, SCC o PSG |
 | **MSX2+** | MSX2+ o turbo R: più colori | FM |
 | **turbo R** | FS-A1ST o FS-A1GT: oggetti più grandi e dettagliati | FM |
+| **MSX2+, low camera** | come la MSX2+, con l'inquadratura più bassa | FM |
+| **turbo R, low camera** | come la turbo R, con l'inquadratura più bassa | FM |
 
 La musica si sceglie da sola: prima l'FM, poi l'SCC, poi il PSG. Il tasto **P** la cambia: nella MSX2 dalla schermata del titolo, nella MSX1 in qualsiasi momento.
 
@@ -42,7 +46,7 @@ Provate su macchine vere: la MSX1 su un Sony HB-501P, la MSX2 su un Sony HB-F700
 
 > **La ROM di partenza è cambiata.** Ora serve quella con le tre canzoni classiche: la versione MSX2 del 1988 con la patch *Enhanced SMS BGM* di ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, usata prima, ha altre canzoni e non va bene.
 
-1. Scarica [OutRun_MSX_v1.3_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.3_patch.zip)
+1. Scarica [OutRun_MSX_v1.4_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.4_patch.zip)
 2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica il file `.bps` della tua macchina alla tua copia di `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
 3. Con la MegaFlashROM SCC+ SD, usando SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, oppure `SROM /E /D9 /R5 OUTRUN1K.ROM` per le patch SCC cartridge
 
@@ -60,6 +64,8 @@ Out Run remade with new graphics, in four versions: one for each MSX generation.
 
 > **This page contains the patches only.** I can't include the game ROM or the BIOS files, so you will need your own copy. Thanks for understanding!
 
+**New in v1.4:** two more versions, for **MSX2+** and **turbo R**, with a lower camera. The road is seen more from behind, the perspective is better and you can see the cars ahead earlier. I also fixed the smoke, which now comes out from behind the wheels, and the Ferrari, which broke into pieces for a moment at the start of a spin. **The earlier versions are unchanged:** pick the one you like best. An MSX2 version with the low camera is in progress.
+
 **New in v1.3:** in the turbo R version, from the second game on the car radio had a spot and its level bars did not move: fixed. The other versions are the same as v1.2.
 
 **New in v1.2:** on a 50 Hz MSX1 the game no longer runs slower. The **V** key, on the music screen, switches between 60 Hz speed and 50 Hz speed. The other versions are the same as v1.1.
@@ -76,6 +82,8 @@ Out Run remade with new graphics, in four versions: one for each MSX generation.
 | **MSX2** | MSX2 with 128 KB of video memory | FM, SCC or PSG |
 | **MSX2+** | MSX2+ or turbo R: more colours | FM |
 | **turbo R** | FS-A1ST or FS-A1GT: larger, more detailed objects | FM |
+| **MSX2+, low camera** | same as MSX2+, with a lower camera | FM |
+| **turbo R, low camera** | same as turbo R, with a lower camera | FM |
 
 The music is chosen automatically: first FM, then SCC, then PSG. The **P** key changes it: on the title screen in the MSX2 version, at any time in the MSX1 version.
 
@@ -88,7 +96,7 @@ Tested on real machines: the MSX1 version on a Sony HB-501P, the MSX2 version on
 
 > **The base ROM has changed.** You now need the one with the three classic songs: the 1988 MSX2 version with the *Enhanced SMS BGM* patch by ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, used before, has other songs and will not work.
 
-1. Download [OutRun_MSX_v1.3_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.3_patch.zip)
+1. Download [OutRun_MSX_v1.4_patch.zip](https://github.com/Z80Nomad/outrun-msx/raw/main/OutRun_MSX_v1.4_patch.zip)
 2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply the `.bps` file for your machine to your own copy of `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
 3. With the MegaFlashROM SCC+ SD, using SofaROM: `SROM /E /D9 /R3 OUTRUN1.ROM`, or `SROM /E /D9 /R5 OUTRUN1K.ROM` for the SCC cartridge patches
 
