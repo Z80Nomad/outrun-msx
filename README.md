@@ -40,12 +40,12 @@ Le novità di prima sono nella [storia dei file](../../commits).
 
 La musica si sceglie da sola: prima l'FM, poi l'SCC, poi il PSG. Il tasto **P** la cambia: nella MSX2 dalla schermata del titolo, nella MSX1 in qualsiasi momento.
 
-Serve una cartuccia flash da almeno 2 MB, oppure un emulatore. MSX1 e MSX2 hanno due patch, il gioco è identico:
+Serve una cartuccia flash da almeno 2 MB, oppure un emulatore. MSX1 e MSX2 (anche high camera) hanno due patch, il gioco è identico:
 
 - **normale**, mapper ASCII8. Usa l'SCC se sta in un'altra cartuccia
 - **SCC cartridge**, mapper Konami SCC. Per chi carica il gioco da una cartuccia che ha l'SCC dentro, come la MegaFlashROM SCC+ SD
 
-Provate su macchine vere: la MSX1 su un Sony HB-501P, le altre su un Panasonic FS-A1GT. **Su un MSX2 e un MSX2+ veri questa versione non è ancora stata provata:** se ne hai uno, scrivi in [Issues](../../issues) com'è andata.
+Provate su macchine vere: la MSX1 su un Sony HB-501P, le altre su un Panasonic FS-A1GT, tranne la MSX2 high camera SCC cartridge, provata solo in emulatore. **Su un MSX2 e un MSX2+ veri questa versione non è ancora stata provata:** se ne hai uno, scrivi in [Issues](../../issues) com'è andata.
 
 ## Come si avvia
 
@@ -99,12 +99,12 @@ Earlier changes are in the [file history](../../commits).
 
 The music is chosen automatically: first FM, then SCC, then PSG. The **P** key changes it: on the title screen in the MSX2 version, at any time in the MSX1 version.
 
-You need a flash cartridge of 2 MB or more, or an emulator. MSX1 and MSX2 come with two patches, the game is the same:
+You need a flash cartridge of 2 MB or more, or an emulator. MSX1 and MSX2 (high camera too) come with two patches, the game is the same:
 
 - **standard**, ASCII8 mapper. Uses an SCC if it is in another cartridge
 - **SCC cartridge**, Konami SCC mapper. If you load the game from a cartridge with its own SCC, such as the MegaFlashROM SCC+ SD
 
-Tested on real machines: the MSX1 version on a Sony HB-501P, the others on a Panasonic FS-A1GT. **This version has not been tried on a real MSX2 or MSX2+ yet:** if you have one, tell me how it went in [Issues](../../issues).
+Tested on real machines: the MSX1 version on a Sony HB-501P, the others on a Panasonic FS-A1GT, except the MSX2 high camera SCC cartridge one, only tried on emulator. **This version has not been tried on a real MSX2 or MSX2+ yet:** if you have one, tell me how it went in [Issues](../../issues).
 
 > **The base ROM has changed.** You now need the one with the three classic songs: the 1988 MSX2 version with the *Enhanced SMS BGM* patch by ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, used before, has other songs and will not work.
 
